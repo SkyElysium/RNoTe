@@ -21,6 +21,9 @@ class Editor(tk.Tk):
 
         self.iconphoto(True, tk.PhotoImage(file = get_path('win_icon')))
 
+        self.status_bar = StatusBar(self)
+        self.status_bar.pack(side = 'bottom', fill = 'x')
+
         self.custom_notebook = CustomNotebook(self)
         self.custom_notebook.pack(fill = 'both', expand = True)
 
@@ -218,3 +221,13 @@ class Editor(tk.Tk):
             user32.OpenClipboard(0)
             user32.GetClipboardData(1)
             user32.CloseClipboard()
+
+
+class StatusBar(tk.Frame):
+    def __init__(self, master: 'Editor'):
+        super().__init__(master)
+
+        self.config(
+            bg = 'white',
+            height = 30
+        )
