@@ -57,17 +57,13 @@ msgstr "复制当前文件路径"
 msgid "Find"
 msgstr "查找"
 
-#: core\dialogs.py:236 core\main_menu.py:28 core\main_menu.py:146
-msgid "Analyze"
-msgstr "分析"
+#: core\dialogs.py:236 core\main_menu.py:146
+msgid "Statistics"
+msgstr "统计"
 
-#: core\dialogs.py:258
-msgid "Analysis Result"
-msgstr "分析结果"
-
-#: core\dialogs.py:261
-msgid "Used Encoding: {encoding}"
-msgstr "使用编码：{encoding}"
+#: core\dialogs.py:256
+msgid "Statistics Result"
+msgstr "统计结果"
 
 #: core\dialogs.py:262
 msgid "Chars: {length}"
@@ -119,6 +115,10 @@ msgstr "另存为..."
 #: C:\Users\Cai\Desktop\RNoTe\core\editor.py:158
 msgid "Save all of the unsaved files by hand?"
 msgstr "存在未保存的文件，在关闭程序前手动保存所有文件？"
+
+#: core\editor.py:257
+msgid "Used Encoding: {encoding}"
+msgstr "使用编码：{encoding}"
 
 #: C:\Users\Cai\Desktop\RNoTe\core\main_menu.py:21
 #: C:\Users\Cai\Desktop\RNoTe\core\main_menu.py:45

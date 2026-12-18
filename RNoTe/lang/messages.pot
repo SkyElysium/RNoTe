@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-10-25 00:41+0800\n"
+"POT-Creation-Date: 2026-12-18 23:52+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -15,30 +15,30 @@ msgstr ""
 "Generated-By: pygettext.py 1.5\n"
 
 
-#: core\custom_notebook.py:106
+#: core\custom_notebook.py:104
 msgid "Save the file before closing?"
 msgstr ""
 
-#: core\custom_notebook.py:118
+#: core\custom_notebook.py:116
 msgid "Untitled"
 msgstr ""
 
-#: core\custom_notebook.py:256 core\main_menu.py:27 core\main_menu.py:119
+#: core\custom_notebook.py:254 core\main_menu.py:27 core\main_menu.py:119
 msgid "Copy"
 msgstr ""
 
-#: core\custom_notebook.py:257 core\main_menu.py:27 core\main_menu.py:124
+#: core\custom_notebook.py:255 core\main_menu.py:27 core\main_menu.py:124
 msgid "Cut"
 msgstr ""
 
-#: core\custom_notebook.py:258 core\custom_notebook.py:282
-#: core\custom_notebook.py:284 core\main_menu.py:27 core\main_menu.py:129
+#: core\custom_notebook.py:256 core\custom_notebook.py:280
+#: core\custom_notebook.py:282 core\main_menu.py:27 core\main_menu.py:129
 #: core\main_menu.py:226 core\main_menu.py:228
 msgid "Paste"
 msgstr ""
 
-#: core\custom_notebook.py:260 core\custom_notebook.py:276
-#: core\custom_notebook.py:278
+#: core\custom_notebook.py:258 core\custom_notebook.py:274
+#: core\custom_notebook.py:276
 msgid "Copy Present Path"
 msgstr ""
 
@@ -46,60 +46,60 @@ msgstr ""
 msgid "Find"
 msgstr ""
 
-#: core\dialogs.py:236 core\main_menu.py:28 core\main_menu.py:146
-msgid "Analyze"
+#: core\dialogs.py:236 core\main_menu.py:146
+msgid "Statistics"
 msgstr ""
 
-#: core\dialogs.py:258
-msgid "Analysis Result"
+#: core\dialogs.py:256
+msgid "Statistics Result"
 msgstr ""
 
-#: core\dialogs.py:261
-msgid "Used Encoding: {encoding}"
-msgstr ""
-
-#: core\dialogs.py:262
+#: core\dialogs.py:259
 msgid "Chars: {length}"
 msgstr ""
 
-#: core\dialogs.py:278 core\main_menu.py:205 core\main_menu.py:213
+#: core\dialogs.py:275 core\main_menu.py:205 core\main_menu.py:213
 msgid "About"
 msgstr ""
 
-#: core\editor.py:56 core\main_menu.py:46
+#: core\editor.py:59 core\main_menu.py:46
 msgid "Open"
 msgstr ""
 
-#: core\editor.py:57 core\editor.py:166
+#: core\editor.py:60 core\editor.py:169
 msgid "All Types"
 msgstr ""
 
-#: core\editor.py:57 core\editor.py:166
+#: core\editor.py:60 core\editor.py:169
 msgid "Text File"
 msgstr ""
 
-#: core\editor.py:74
+#: core\editor.py:77
 msgid "The file path you open is not exist"
 msgstr ""
 
-#: core\editor.py:91 core\editor.py:107
+#: core\editor.py:94 core\editor.py:110
 msgid "Cannot open this file, it may be a program"
 msgstr ""
 
-#: core\editor.py:96
+#: core\editor.py:99
 msgid "The file format is not UTF-8, it may be {encoding}, try it?"
 msgstr ""
 
-#: core\editor.py:148
+#: core\editor.py:151
 msgid "The file is read in {encoding}, not UTF-8,sure save in it? \"No\" to use UTF-8"
 msgstr ""
 
-#: core\editor.py:164 core\main_menu.py:26 core\main_menu.py:56
+#: core\editor.py:167 core\main_menu.py:26 core\main_menu.py:56
 msgid "Save As..."
 msgstr ""
 
-#: core\editor.py:201
+#: core\editor.py:204
 msgid "Save all of the unsaved files by hand?"
+msgstr ""
+
+#: core\editor.py:257
+msgid "Used Encoding: {encoding}"
 msgstr ""
 
 #: core\main_menu.py:26 core\main_menu.py:51
@@ -120,6 +120,10 @@ msgstr ""
 
 #: core\main_menu.py:27 core\main_menu.py:113
 msgid "Redo"
+msgstr ""
+
+#: core\main_menu.py:28
+msgid "Analyze"
 msgstr ""
 
 #: core\main_menu.py:28 core\main_menu.py:135
