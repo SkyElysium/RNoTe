@@ -55,6 +55,7 @@ class CustomNotebook(ttk.Notebook):
         self.bind('<ButtonRelease-1>', self._move_selected_tab)
 
         self.bind('<<NotebookTabChanged>>', self.update_info_on_title)
+        self.bind('<<NotebookTabChanged>>', self.editor.status_bar.update, add = '+')
 
     def _on_pressing_close(self, event):
 
@@ -86,10 +87,7 @@ class CustomNotebook(ttk.Notebook):
         title = get_settings('win_title')
 
         if text_tab.path:
-
             self.editor.title(f'{title} - {text_tab.path}')
-            if text_tab.encoding:
-                self.editor.title(f'{title} - {text_tab.path} <{text_tab.encoding}>')
         else:
             self.editor.title(title)
 

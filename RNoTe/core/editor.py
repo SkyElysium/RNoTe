@@ -225,9 +225,33 @@ class Editor(tk.Tk):
 
 class StatusBar(tk.Frame):
     def __init__(self, master: 'Editor'):
+
         super().__init__(master)
+
+        self.editor = self.master
+
+        self.encoding = tk.StringVar(self, '')
 
         self.config(
             bg = 'white',
             height = 30
         )
+
+        self.interface()
+
+    def interface(self):
+
+        tk.Label(self, bg = 'white', textvariable = self.encoding).pack(side = 'right')
+
+    def update(self, event = None):
+
+        if not self.editor.custom_notebook.tabs():
+            self.encoding.set('')
+
+            return
+
+        # Note: translation sign: _
+        __, tab = self.editor.custom_notebook.get_tab()
+
+        encoding = 'UTF-8' if not tab.encoding else tab.encoding
+        self.encoding.set(_('Used Encoding: {encoding}').format(encoding = encoding))

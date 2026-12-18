@@ -250,15 +250,12 @@ class AnalyzeDialog(Dialog):
         # Note: translation sign: _
         __, tab = self.editor.custom_notebook.get_tab()
 
-        encoding = 'UTF-8' if not tab.encoding else tab.encoding
-
         text = tab.text_panel.get('1.0', 'end-1c')
         length = len(text)
 
         label_frame = ttk.Labelframe(self, text = _('Analysis Result'))
         label_frame.pack(fill = 'both', expand = True, padx = 3, pady = 3)
 
-        tk.Label(label_frame, text = _('Used Encoding: {encoding}').format(encoding = encoding)).pack()
         tk.Label(label_frame, text = _('Chars: {length}').format(length = length)).pack()
 
 def show_analyze_dialog():
