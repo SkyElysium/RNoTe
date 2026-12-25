@@ -10,7 +10,7 @@ and it's proper to edit text and take notes.
 
 ## Preview
 
-![screenshot](screenshots/screenshot.png)
+![screenshot](screenshots/screenshot_en.png)
 
 ## Usage
 
