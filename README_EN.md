@@ -20,7 +20,7 @@ pip install chardet
 ```
 
 &emsp;&emsp; Download the static version from Realeases  
-or package by yourself (Pyinstaller as example):
+or package by yourself (Pyinstaller as an example):
 
 &emsp;&emsp;1.Execute the packaging command in the root directionary：
 
@@ -32,6 +32,6 @@ pyinstaller main.spec
 
 > ```_internal``` only remains on Pyinstaller 6.0.0+
 
-&emsp;&emsp;welcome to contribute this project,
+&emsp;&emsp;welcome to contribute to this project,
 
 > Bilibili: [SkyElysium](https://space.bilibili.com/1994381139?spm_id_from=333.1007.0.0) | E-mail: skyelysium@outlook.com
