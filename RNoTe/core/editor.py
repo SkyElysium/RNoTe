@@ -30,11 +30,9 @@ class Editor(tk.Tk):
         self.main_menu = MainMenu(self)
         self.config(menu = self.main_menu)
 
-        # Open with
-        try:
-            self.open_file(file_path = sys.argv[1].replace('\\', '/'))
-        except IndexError:
-            self.custom_notebook.add_tab()
+        # The timer make sure "mainloop" has been executed,
+        # or you can't type unless you refocus the window.
+        self.after(1, self.open_with)
 
         bindings = {
             ('<Control-n>', '<Control-N>')        : self.custom_notebook.add_tab,
@@ -52,6 +50,15 @@ class Editor(tk.Tk):
                 self.bind(shortcut, method)
 
         self.protocol('WM_DELETE_WINDOW', self.exiting)
+
+    def open_with(self):
+
+        # Open with (try-except means if "sys.argv[1]" empty)
+        try:
+            # "replace" unifies the path format displayed on "recent file".
+            self.open_file(file_path = sys.argv[1].replace('\\', '/'))
+        except IndexError:
+            self.custom_notebook.add_tab()
 
     def open_file(self, event = None, file_path = ''):
 
