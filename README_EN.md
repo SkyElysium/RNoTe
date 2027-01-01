@@ -39,8 +39,6 @@ pyinstaller main.spec
 > [!NOTE]
 > _internal only remains on Pyinstaller 6.0.0+
 
-Welcome to give suggestions about this project
-
 ## Features
 
 - [x] Multiple Encoding
@@ -48,5 +46,7 @@ Welcome to give suggestions about this project
 - [x] Basic Editing Features
 
 ---
+
+Welcome to give suggestions about this project
 
 > Bilibili: [SkyElysium](https://space.bilibili.com/1994381139?spm_id_from=333.1007.0.0) | E-mail: skyelysium@outlook.com
