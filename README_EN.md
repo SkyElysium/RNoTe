@@ -41,7 +41,7 @@ pyinstaller main.spec
 
 ## Features
 
-- [x] Multiple Encoding
+- [x] Multiple Encodings
 - [x] Multiple Tabs（can be moved）
 - [x] Basic Editing Features
 
