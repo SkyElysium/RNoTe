@@ -1,7 +1,7 @@
 # RNoTe
 
 ![Static Badge](https://img.shields.io/badge/Python-3.8.9-blue?logo=python&logoColor=white)
-![Static Badge](https://img.shields.io/badge/Frame-tkiniter-coral?style=flat)
+![Static Badge](https://img.shields.io/badge/Frame-tkinter-coral?style=flat)
 
 简体中文 | [English](README_EN.md)
 
